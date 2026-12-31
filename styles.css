@@ -72,6 +72,9 @@ a:hover {
 }
 
 .mobile-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   font-weight: 700;
   font-size: 0.98rem;
   color: var(--text-primary);
@@ -79,6 +82,13 @@ a:hover {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.brand-logo {
+  width: 1.25em;
+  height: 1.25em;
+  flex-shrink: 0;
+  display: block;
 }
 
 .menu-toggle {
@@ -150,7 +160,9 @@ a:hover {
 }
 
 .sidebar-brand-title {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
   font-size: 1.05rem;
   font-weight: 700;
   line-height: 1.25;

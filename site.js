@@ -88,13 +88,18 @@ const SITE_CONFIG = {
     });
   });
 
+  const brandLogoHtml =
+    '<img class="brand-logo" src="images/trapezoid-logo.svg" alt="" aria-hidden="true">';
+
   // 1. Mobile Header & Backdrop
   const mobileHeader = document.createElement("header");
   mobileHeader.className = "mobile-header";
   mobileHeader.innerHTML =
     '<a class="mobile-brand" href="index.html">' +
+    brandLogoHtml +
+    "<span>" +
     escapeHtml(SITE_CONFIG.siteTitle) +
-    " — Traffic Council</a>" +
+    " — Traffic Council</span></a>" +
     '<button type="button" class="menu-toggle" id="menu-toggle" aria-controls="site-sidebar" aria-expanded="false">' +
     "&#9776; Topics</button>";
 
@@ -142,7 +147,10 @@ const SITE_CONFIG = {
       '<div class="sidebar-header">' +
       '<a class="sidebar-brand" href="index.html">' +
       '<span class="sidebar-brand-title">' +
+      "<span>" +
       escapeHtml(SITE_CONFIG.siteTitle) +
+      "</span>" +
+      brandLogoHtml +
       "</span>" +
       '<span class="sidebar-brand-subtitle">' +
       escapeHtml(SITE_CONFIG.siteSubtitle) +
