@@ -286,6 +286,7 @@ a:hover {
   font-size: 1.04rem;
   line-height: 1.72;
   color: var(--text-primary);
+  text-align: justify;
 }
 
 .page-content ul,
@@ -297,6 +298,7 @@ a:hover {
 .page-content li {
   margin-bottom: 0.4rem;
   font-size: 1.02rem;
+  text-align: justify;
 }
 
 .page-content figure {
@@ -305,6 +307,10 @@ a:hover {
   background: var(--bg-sidebar);
   border: 1px solid var(--border);
   border-radius: 8px;
+}
+
+.page-content figure.figure-flyer {
+  max-width: 480px;
 }
 
 .page-content figure img {
@@ -326,6 +332,7 @@ a:hover {
   border-left: 3px solid var(--accent);
   background: var(--bg-sidebar);
   color: var(--text-secondary);
+  text-align: justify;
 }
 
 /* ---------- Feedback Footer (Every Page) ---------- */
@@ -399,6 +406,10 @@ a:hover {
 
   .article h1 {
     font-size: 1.65rem;
+  }
+
+  .page-content figure.figure-flyer {
+    max-width: 100%;
   }
 }
 

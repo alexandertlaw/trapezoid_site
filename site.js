@@ -11,7 +11,13 @@ const SITE_CONFIG = {
     {
       title: "",
       pages: [
-        { title: "Home / Announcements / Schedule", href: "index.html" },
+        { title: "Announcements", href: "announcements.html" },
+        { title: "Schedule", href: "schedule.html" }
+      ]
+    },
+    {
+      title: "",
+      pages: [
         { title: "What is The Trapezoid?", href: "what-is-the-trapezoid.html" }
       ]
     },
@@ -71,7 +77,7 @@ const SITE_CONFIG = {
   }
 
   let currentSectionTitle = "";
-  let currentPageTitle = "";
+  let currentPageTitle = currentFile === "index.html" ? "Home" : "";
 
   SITE_CONFIG.sections.forEach(function (section) {
     section.pages.forEach(function (page) {
