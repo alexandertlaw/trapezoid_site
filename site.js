@@ -60,6 +60,12 @@ const SITE_CONFIG = {
         { title: "More Traffic Lights", href: "more-traffic-lights.html" },
         { title: "Your Suggestions", href: "your-suggestions.html" }
       ]
+    },
+    {
+      title: "",
+      pages: [
+        { title: "Further Resources", href: "further-resources.html" }
+      ]
     }
   ]
 };
