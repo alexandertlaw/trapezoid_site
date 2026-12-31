@@ -245,6 +245,10 @@ a:hover {
   font-weight: 600;
 }
 
+.nav-link-bold {
+  font-weight: 700;
+}
+
 /* ---------- Main Content Area ---------- */
 
 .main {
@@ -345,6 +349,12 @@ a:hover {
   background: var(--bg-sidebar);
   color: var(--text-secondary);
   text-align: justify;
+}
+
+.page-content hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0 1.25rem;
 }
 
 /* ---------- Feedback Footer (Every Page) ---------- */

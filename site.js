@@ -11,7 +11,7 @@ const SITE_CONFIG = {
     {
       title: "",
       pages: [
-        { title: "Announcements", href: "announcements.html" },
+        { title: "Announcements", href: "announcements.html", bold: true },
         { title: "Schedule", href: "schedule.html" }
       ]
     },
@@ -123,8 +123,11 @@ const SITE_CONFIG = {
       const itemsHtml = section.pages
         .map(function (page) {
           const isActive = page.href.toLowerCase() === currentFile;
+          const linkClass = page.bold ? "nav-link nav-link-bold" : "nav-link";
           return (
-            '<li><a class="nav-link" href="' +
+            '<li><a class="' +
+            linkClass +
+            '" href="' +
             escapeHtml(page.href) +
             '"' +
             (isActive ? ' aria-current="page"' : "") +
