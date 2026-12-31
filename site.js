@@ -35,7 +35,6 @@ const SITE_CONFIG = {
     {
       title: "Proposals",
       pages: [
-        { title: "Proposals History", href: "proposals-history.html" },
         { title: 'Claremont Ave. "Road Diet"', href: "claremont-ave-road-diet.html" },
         { title: "Hardening Left Turns From Border Avenues", href: "hardening-left-turns-from-border-avenues.html" },
         { title: "Left Turn From Claremont Only at Forest/Colby", href: "left-turn-from-claremont-only-at-forest-colby.html" },
@@ -51,13 +50,13 @@ const SITE_CONFIG = {
     {
       title: "Traffic Calming Toolbox",
       pages: [
-        { title: "Diverters", href: "diverters.html" },
         { title: "Hardening Left Turns", href: "hardening-left-turns.html" },
         { title: "Bulb-Outs", href: "bulb-outs.html" },
         { title: "Slow Streets", href: "slow-streets.html" },
         { title: "Speed Bumps", href: "speed-bumps.html" },
         { title: "Temporary / Pilot Measures", href: "temporary-pilot-measures.html" },
         { title: "More Traffic Lights", href: "more-traffic-lights.html" },
+        { title: "Diverters", href: "diverters.html" },
         { title: "Your Suggestions", href: "your-suggestions.html" }
       ]
     },
