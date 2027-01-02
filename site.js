@@ -24,39 +24,19 @@ const SITE_CONFIG = {
     {
       title: "Traffic Problems",
       pages: [
-        { title: "Traffic Problems", href: "traffic-problems.html" },
-        { title: "Claremont Ave. Safety", href: "claremont-ave-safety.html" },
-        { title: "Hillegass Cut-Through Traffic", href: "hillegass-cut-through-traffic.html" },
-        { title: "Colby Traffic Speed & Volume", href: "colby-traffic-speed-and-volume.html" },
-        { title: "Martin St. Cut-Through Traffic", href: "martin-st-cut-through-traffic.html" },
+        { title: "Big Picture", href: "big-picture.html" },
         { title: "Suggest Other Issues", href: "suggest-other-issues.html" }
       ]
     },
     {
       title: "Proposals",
       pages: [
-        { title: 'Claremont Ave. "Road Diet"', href: "claremont-ave-road-diet.html" },
-        { title: "Hardening Left Turns From Border Avenues", href: "hardening-left-turns-from-border-avenues.html" },
-        { title: "Left Turn From Claremont Only at Forest/Colby", href: "left-turn-from-claremont-only-at-forest-colby.html" },
-        { title: "Slow Streets in the Wormhole", href: "slow-streets-in-the-wormhole.html" },
-        { title: "Closing Martin & Claremont", href: "closing-martin-and-claremont.html" },
-        { title: "Closing Hillegass & Claremont", href: "closing-hillegass-and-claremont.html" },
-        { title: "Alcatraz Issues / Proposals?", href: "alcatraz-issues-proposals.html" },
-        { title: "Telegraph Issues / Proposals?", href: "telegraph-issues-proposals.html" },
-        { title: "Diverters at 62nd & Hillegass", href: "diverters-on-62nd-and-hillegass.html" },
         { title: "Your Proposals", href: "your-proposals.html" }
       ]
     },
     {
       title: "Traffic Calming Toolbox",
       pages: [
-        { title: "Hardening Left Turns", href: "hardening-left-turns.html" },
-        { title: "Bulb-Outs", href: "bulb-outs.html" },
-        { title: "Slow Streets", href: "slow-streets.html" },
-        { title: "Speed Bumps", href: "speed-bumps.html" },
-        { title: "Temporary / Pilot Measures", href: "temporary-pilot-measures.html" },
-        { title: "More Traffic Lights", href: "more-traffic-lights.html" },
-        { title: "Diverters", href: "diverters.html" },
         { title: "Your Suggestions", href: "your-suggestions.html" }
       ]
     },
