@@ -5,19 +5,14 @@
 
 const SITE_CONFIG = {
   siteTitle: "The Trapezoid",
-  siteSubtitle: "Neighborhood Traffic Advisory Council",
+  siteSubtitle: "Neighborhood Traffic Group",
   feedbackEmail: "comments@trapezoidtraffic.com",
   sections: [
     {
       title: "",
       pages: [
         { title: "Announcements", href: "announcements.html", bold: true },
-        { title: "Schedule", href: "schedule.html" }
-      ]
-    },
-    {
-      title: "",
-      pages: [
+        { title: "Schedule", href: "schedule.html" },
         { title: "What is The Trapezoid?", href: "what-is-the-trapezoid.html" }
       ]
     },
@@ -25,18 +20,21 @@ const SITE_CONFIG = {
       title: "Traffic Problems",
       pages: [
         { title: "Big Picture", href: "big-picture.html" },
+        { title: "(More to Come Here)" },
         { title: "Suggest Other Issues", href: "suggest-other-issues.html" }
       ]
     },
     {
       title: "Proposals",
       pages: [
+        { title: "(More to Come Here)" },
         { title: "Your Proposals", href: "your-proposals.html" }
       ]
     },
     {
       title: "Traffic Calming Toolbox",
       pages: [
+        { title: "(More to Come Here)" },
         { title: "Your Suggestions", href: "your-suggestions.html" }
       ]
     },
@@ -66,7 +64,7 @@ const SITE_CONFIG = {
 
   SITE_CONFIG.sections.forEach(function (section) {
     section.pages.forEach(function (page) {
-      if (page.href.toLowerCase() === currentFile) {
+      if (page.href && page.href.toLowerCase() === currentFile) {
         currentSectionTitle = section.title;
         currentPageTitle = page.title;
       }
@@ -84,7 +82,7 @@ const SITE_CONFIG = {
     brandLogoHtml +
     "<span>" +
     escapeHtml(SITE_CONFIG.siteTitle) +
-    " — Traffic Council</span></a>" +
+    " — Traffic Group</span></a>" +
     '<button type="button" class="menu-toggle" id="menu-toggle" aria-controls="site-sidebar" aria-expanded="false">' +
     "&#9776; Topics</button>";
 
@@ -101,6 +99,13 @@ const SITE_CONFIG = {
     const sectionsHtml = SITE_CONFIG.sections.map(function (section) {
       const itemsHtml = section.pages
         .map(function (page) {
+          if (!page.href) {
+            return (
+              '<li><span class="nav-placeholder">' +
+              escapeHtml(page.title) +
+              "</span></li>"
+            );
+          }
           const isActive = page.href.toLowerCase() === currentFile;
           const linkClass = page.bold ? "nav-link nav-link-bold" : "nav-link";
           return (
